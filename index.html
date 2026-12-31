@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111d" />
+  <meta name="description" content="A modern interactive personal website demo." />
+  <title>Liquid — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="water" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Liquid home"><span class="brand-mark">◉</span> liquid<span class="brand-dot">.</span></a>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#goals">Goals</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="eyebrow"><span class="pulse"></span> A DIGITAL SPACE · SAMPLE PROFILE</div>
+      <h1>Ideas in motion.<br><span class="gradient-text">A life in progress.</span></h1>
+      <p class="hero-copy">A personal corner of the internet for work, experiments, ambitions and everything in between.</p>
+      <div class="hero-actions"><a class="button primary" href="#work">Explore the page <span>↓</span></a><a class="button ghost" href="#contact">Get in touch <span>↗</span></a></div>
+      <div class="hero-meta"><span>DESIGN · BUILD · EXPLORE</span><span class="scroll-hint">SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="section-wrap intro" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="intro-grid">
+        <h2>A little bit of<br><span class="muted">everything.</span></h2>
+        <div><p class="large-copy">Curious by default. Driven by possibility. This is a living snapshot of what I do, what I make and where I want to go.</p><p class="sub-copy">Replace this sample copy with your own story whenever you're ready. The layout, animations and interactions are already wired up.</p></div>
+      </div>
+      <div class="stats">
+        <div class="stat-card"><strong>07<span>+</span></strong><small>YEARS LEARNING</small></div>
+        <div class="stat-card"><strong>12</strong><small>PROJECTS EXPLORED</small></div>
+        <div class="stat-card"><strong>∞</strong><small>IDEAS TO TEST</small></div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="work">
+      <div class="section-heading"><div><div class="section-label">02 / THE JOURNEY</div><h2>Things I've <span class="gradient-text">worked on.</span></h2></div><p class="section-aside">A few chapters from an evolving journey.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">2024 — NOW</div><div class="timeline-line"></div><div><h3>Senior Software Engineer</h3><p class="muted">Example Company · Product Engineering</p><p>Building reliable systems, solving complex problems and learning something new every day.</p><div class="tags"><span>Engineering</span><span>Systems</span><span>Collaboration</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2022 — 2024</div><div class="timeline-line"></div><div><h3>Software Engineer</h3><p class="muted">Another Company · Platform Team</p><p>Worked across product features, infrastructure and cross-functional projects.</p><div class="tags"><span>Development</span><span>Networking</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">2019 — 2022</div><div class="timeline-line"></div><div><h3>Engineer in the making</h3><p class="muted">Early career · Learning by building</p><p>Developed the foundations: curiosity, craft and a habit of breaking down hard problems.</p><div class="tags"><span>Learning</span><span>Foundations</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="projects">
+      <div class="section-heading"><div><div class="section-label">03 / SELECTED WORK</div><h2>Made with <span class="gradient-text">curiosity.</span></h2></div><p class="section-aside">A few sample cards. Add links to your real work.</p></div>
+      <div class="project-grid">
+        <a class="project-card project-feature" href="#contact"><div class="project-art art-one"><span class="orb"></span><span class="art-caption">01 / EXPERIMENT</span></div><div class="project-info"><div><h3>Fluid Interface</h3><p>An exploration of motion, depth and interaction.</p></div><span class="arrow">↗</span></div></a>
+        <a class="project-card" href="#contact"><div class="project-art art-two"><div class="grid-art"></div><span class="art-caption">02 / TOOL</span></div><div class="project-info"><div><h3>Focus Board</h3><p>A simple space to organise priorities.</p></div><span class="arrow">↗</span></div></a>
+        <a class="project-card" href="#contact"><div class="project-art art-three"><div class="rings"></div><span class="art-caption">03 / CONCEPT</span></div><div class="project-info"><div><h3>Signal / Noise</h3><p>Making room for the ideas that matter.</p></div><span class="arrow">↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="section-wrap goals-section" id="goals">
+      <div class="section-label">04 / LOOKING AHEAD</div><h2>Always becoming<span class="gradient-text">.</span></h2>
+      <p class="section-aside">A few directions worth moving toward.</p>
+      <div class="goal-list">
+        <button class="goal" aria-expanded="false"><span class="goal-number">01</span><span><b>Build useful things</b><small>Turn ideas into thoughtful, working products.</small></span><span class="goal-plus">+</span></button>
+        <button class="goal" aria-expanded="false"><span class="goal-number">02</span><span><b>Keep learning</b><small>Stay curious and go deeper into the craft.</small></span><span class="goal-plus">+</span></button>
+        <button class="goal" aria-expanded="false"><span class="goal-number">03</span><span><b>Make room for life</b><small>Balance ambition with health, people and experiences.</small></span><span class="goal-plus">+</span></button>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-label">05 / THE NEXT CHAPTER</div><h2>Have something<br>in <span class="gradient-text">mind?</span></h2>
+      <p>Good conversations can start anywhere. Find me around the internet.</p>
+      <div class="socials"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube ↗</a><a href="mailto:hello@example.com">Email ↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">◉ liquid<span class="brand-dot">.</span></a><span>Designed to evolve · <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
